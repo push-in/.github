@@ -8,7 +8,7 @@
 **The native runtime for PHP.**<br>
 Servers, desktop and mobile from one PHP codebase. No Electron. No Node. No browser in the middle.
 
-[Docs](https://push-in.github.io/pam-docs/introduction/) · [Quick start](https://github.com/push-in/pam#quick-start) · [Ecosystem](https://github.com/push-in/pam#ecosystem) · [Discussions](https://github.com/push-in/pam/discussions)
+[Docs](https://pamphp.com/introduction/) · [Quick start](https://github.com/push-in/pam#quick-start) · [Ecosystem](https://github.com/push-in/pam#ecosystem) · [Discussions](https://github.com/push-in/pam/discussions)
 
 </div>
 
@@ -21,7 +21,7 @@ PAM (PHP, Always in Memory) keeps your PHP application in memory on a Rust and T
 Install the CLI:
 
 ```sh
-curl -fsSL https://github.com/push-in/pam/releases/latest/download/install.sh | sh
+curl -fsSL https://pamphp.com/install | sh
 ```
 
 <sub>Packages on [Packagist](https://packagist.org/packages/pushinbr/) · Made in Brazil by [Pushin](https://pushin.com.br)</sub>
